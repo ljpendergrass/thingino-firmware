@@ -1,0 +1,2 @@
+# Enable Tailscale VPN (Thingino VPN Selection -> Tailscale; requires 16MB flash layout)
+BR2_PACKAGE_THINGINO_VPN_TAILSCALE=y
